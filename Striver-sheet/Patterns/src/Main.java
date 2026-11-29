@@ -29,10 +29,124 @@ void main() {
 //    pattern14(5);
 //    pattern15(5);
 //      pattern16(5);
-    pattern17(5);
+//    pattern17(5);
+//    pattern18(5);
+//    pattern18StriverApproach(5);
+//    pattern19(5);
+//pattern20(5);
+//*****
+//*   *
+//*   *
+//*   *
+//*****
+pattern21(5);
 
 }
 
+private void pattern21(int n) {
+   // row 1 , row ( n ) , col 1 , col ( n -1 )
+    for (int row = 1; row <= n; row++) {
+        for (int col = 1; col <= n ; col++) {
+            if (row == 1 | row == n | col == 1 || col == n)
+                System.out.print("*");
+            else
+                System.out.print(" ");
+        }
+        System.out.println();
+    }
+}
+
+private void pattern20(int n) {
+
+    for (int row  = 1; row  <= 2*n - 1; row ++) {
+
+        int numofCols = row > n ? 2*n - row : row;
+        int numOfSpaces = row > n ? ( 2*row - 2*n) : ( 2*n - 2*row) ;
+
+        //star1
+        for (int col = 1; col <= numofCols ; col++) {
+            System.out.print("*");
+        }
+        //spaces
+        for (int spaces = 1; spaces <= numOfSpaces; spaces++) {
+            System.out.print(" ");
+        }
+        //star2
+        for (int col = 1; col <= numofCols ; col++) {
+            System.out.print("*");
+        }
+
+        System.out.println();
+    }
+
+
+}
+
+private void pattern19(int n) {
+
+    int numOfSpaces = 0;
+    for (int row  = 0; row  < n; row ++) {
+
+        for (int col = 0; col < n - row ; col++) {
+            System.out.print("*");
+        }
+
+        for (int spaces = 1; spaces <= numOfSpaces; spaces++) {
+            System.out.print(" ");
+        }
+
+        for (int col = 0; col < n - row ; col++) {
+            System.out.print("*");
+        }
+
+        numOfSpaces+=2;
+
+        System.out.println();
+    }
+
+    numOfSpaces = 2*n - 2;
+    for (int row = 5; row < 2*n ; row++) {
+        //sec 2
+
+        for (int col = 1; col <= row - n + 1 ; col++) {
+            System.out.print("*");
+        }
+
+        for (int spaces = 1; spaces <= numOfSpaces; spaces++) {
+            System.out.print(" ");
+        }
+
+        for (int col = 1; col <= row - n +1  ; col++) {
+            System.out.print("*");
+        }
+
+        numOfSpaces-=2;
+
+        System.out.println();
+    }
+}
+
+private void pattern18StriverApproach(int n) {
+    for (int row = 0; row < n; row++) {
+
+        for (int charac = 'E' - row ; charac <= 'E'; charac++ ) {
+            System.out.print((char)charac);
+        }
+
+        System.out.println();
+    }
+}
+
+private void pattern18(int n) {
+    for (int row  = 1; row  <= n; row ++) {
+
+        for (int col = n-row+1; col <= n; col++) {
+            System.out.print((char) ('A' + col - 1));
+        }
+
+        System.out.println();
+    }
+}
 
 private void pattern17(int n) {
     for (int row  = 1; row  <= n; row ++) {
@@ -65,7 +179,6 @@ private void pattern16(int n) {
         System.out.println();
     }
 }
-
 
 private void pattern12(int n) {
 

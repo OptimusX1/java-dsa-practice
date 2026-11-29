@@ -24,22 +24,92 @@ void main() {
 //    System.out.println();
 //pattern11(2);
 //pattern11Optimised(5);
-// pattern12(5);
-    pattern13(5);
+//    pattern12(5);
+// pattern13(5);
+//    pattern14(5);
+//    pattern15(5);
+//      pattern16(5);
+    pattern17(5);
+
 }
 
-private void pattern13(int n) {
-    for (int row = 1; row <= n ; row++) {
-        String value = "A";
-        for (int col = 1; col <= row ; col++) {
-            System.out.print(value);
+
+private void pattern17(int n) {
+    for (int row  = 1; row  <= n; row ++) {
+
+        for (int spaces = 1; spaces <= n-row ; spaces++) {
+            System.out.print(" ");
+        }
+//        int totalcols = row + (row-1) ; // r1 - 1,  r2 - 3, r3 - 5
+        for (int col = 1; col <= row; col++) {
+            char forwardAlphabets = (char) ( 'A' + col - 1) ;
+            System.out.print(forwardAlphabets) ;
+        }
+
+        for (int col = row - 1; col >= 1; col--) {
+            char backwardAlphabets = (char) ( 'A' + col - 1) ;
+            System.out.print(backwardAlphabets) ;
+        }
+
+        System.out.println();
+    }
+}
+
+private void pattern16(int n) {
+    for (int row  = 1; row  <= n; row ++) {
+
+        for (int col = 1; col <= row; col++) {
+            System.out.print((char) ('A' + row - 1));
+        }
+
+        System.out.println();
+    }
+}
+
+
+private void pattern12(int n) {
+
+
+    for (int row  = 1; row  <= n; row ++) {
+
+        for (int col = 1; col <= row; col++) {
+            System.out.print(col);
+        }
+        // Spaces
+        for (int spaces = 1; spaces <= n-row ; spaces++) {
+            System.out.print("  ");
+        }
+        for (int col = row; col >= 1; col--) {
+            System.out.print(col);
+        }
+        System.out.println();
+    }
+}
+
+private void pattern14(int n) {
+    for (int row = n; row > 0  ; row--) {
+
+        for (char col = 'A' ; col < 'A' + row   ; col++) {
+
+            System.out.print(col );
 
         }
         System.out.println();
     }
 }
 
-void pattern12(int n ){
+private void pattern15(int n) {
+    for (int row = 1; row <= n ; row++) {
+        String value = "A";
+        for (int col = 1; col <= row ; col++) {
+            System.out.print((char) ( 'A' + (col - 1) ) );
+
+        }
+        System.out.println();
+    }
+}
+
+void pattern13(int n ){
     int value = 1;
 //    System.out.println("value outside for loop: " + value);
     for (int row = 1; row <= n; row++) {

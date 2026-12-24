@@ -23,7 +23,25 @@ public class Questions {
 //        powerOf2(0);
 
 //        Q 13 : find the a power b  ex: 2 power 6
-        power(3,9);
+//        power(3,9);
+
+// Question 15 :
+      int value = findXORFromZeroToA(9);
+        System.out.println(value);
+
+
+    }
+
+    private static int findXORFromZeroToA(int n) {
+        if (n % 4 == 0)
+            return n;
+        else if(n % 4 == 3 )
+            return  0;
+        else if (n % 4 == 2 ) {
+            return  n + 1;
+        }
+        else
+            return  1;
     }
 
     private  static  void  power(int base, int power){

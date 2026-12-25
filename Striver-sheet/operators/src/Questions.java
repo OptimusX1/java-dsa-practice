@@ -27,9 +27,21 @@ public class Questions {
 
 // Question 15 :
       int value = findXORFromZeroToA(9);
-        System.out.println(value);
+//        System.out.println(value);
+//Question 16 : find XOR of a to b
+// do the xor of 0 to b , and do XOR of 0 to (a - 1) --> subract this
+        int mainValue = findXORFromAToB(3, 9);
+        System.out.println(mainValue);
 
+    }
 
+    private static int findXORFromAToB(int a , int b) {
+        int xorFromZeroToB  = findXORFromZeroToA(b);
+        int xorFromZeroToBeforeA  = findXORFromZeroToA(a-1);
+        int rangeXOR  = xorFromZeroToB ^ xorFromZeroToBeforeA;   // How ^
+//        System.out.println(value3);
+
+        return  rangeXOR;
     }
 
     private static int findXORFromZeroToA(int n) {
